@@ -1,0 +1,86 @@
+---
+claims:
+  - id: CLAIM-001
+    statement: Project README is tracked at README.md.
+    claim_type: documentation
+    state: observed
+    source_ids:
+      - SRC-002
+    evidence_ids:
+      - EVID-002
+    verification_ids:
+      - VERIF-001
+    confidence: High
+    temporal:
+      observed_at: '2026-12-13T19:41:15Z'
+      valid_for_source_commit: f41a7c9e08a933b3d2e46b252ea76a386cf3ef2c
+  - id: CLAIM-002
+    statement: Terraform input declarations is tracked at variables.tf.
+    claim_type: architecture
+    state: observed
+    source_ids:
+      - SRC-003
+    evidence_ids:
+      - EVID-003
+    verification_ids:
+      - VERIF-002
+    confidence: High
+    temporal:
+      observed_at: '2026-12-13T19:41:15Z'
+      valid_for_source_commit: f41a7c9e08a933b3d2e46b252ea76a386cf3ef2c
+  - id: CLAIM-003
+    statement: Terraform configuration is tracked at 03-s3.tf.
+    claim_type: architecture
+    state: observed
+    source_ids:
+      - SRC-004
+    evidence_ids:
+      - EVID-004
+    verification_ids:
+      - VERIF-003
+    confidence: High
+    temporal:
+      observed_at: '2026-12-13T19:41:15Z'
+      valid_for_source_commit: f41a7c9e08a933b3d2e46b252ea76a386cf3ef2c
+  - id: CLAIM-004
+    statement: Shell script is tracked at user-data.sh.
+    claim_type: architecture
+    state: observed
+    source_ids:
+      - SRC-005
+    evidence_ids:
+      - EVID-005
+    verification_ids:
+      - VERIF-004
+    confidence: High
+    temporal:
+      observed_at: '2026-12-13T19:41:15Z'
+      valid_for_source_commit: f41a7c9e08a933b3d2e46b252ea76a386cf3ef2c
+  - id: CLAIM-005
+    statement: The source revision contains 15 regular tracked files.
+    claim_type: documentation
+    state: observed
+    source_ids:
+      - SRC-001
+    evidence_ids:
+      - EVID-001
+    verification_ids:
+      - VERIF-005
+    confidence: High
+    temporal:
+      observed_at: '2026-12-13T19:41:15Z'
+      valid_for_source_commit: f41a7c9e08a933b3d2e46b252ea76a386cf3ef2c
+  - id: CLAIM-006
+    statement: The README introduction mentions Terraform, deployment, notes, architecture.
+    claim_type: documentation
+    state: observed
+    source_ids:
+      - SRC-002
+    evidence_ids:
+      - EVID-002
+    verification_ids:
+      - VERIF-006
+    confidence: High
+    temporal:
+      observed_at: '2026-12-13T19:41:15Z'
+      valid_for_source_commit: f41a7c9e08a933b3d2e46b252ea76a386cf3ef2c

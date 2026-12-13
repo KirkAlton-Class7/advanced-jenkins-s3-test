@@ -1,0 +1,24 @@
+---
+id: REPO-001
+type: repository
+name: advanced-jenkins-s3-test
+purpose: The README introduction mentions Terraform, deployment, notes, architecture.
+repository_type:
+  - infrastructure as code
+languages_by_file_extension:
+  Terraform: 6
+  Markdown: 3
+  YAML: 1
+  Shell: 1
+source_commit: f41a7c9e08a933b3d2e46b252ea76a386cf3ef2c
+confidence: High for source presence
+evidence:
+  - EVID-001
+  - EVID-002
+  - EVID-003
+  - EVID-004
+  - EVID-005
+unverified:
+  - Runtime configuration
+  - Deployed services
+  - Operational maturity

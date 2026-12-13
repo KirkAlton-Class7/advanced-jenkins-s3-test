@@ -1,0 +1,20 @@
+---
+fork: KirkAlton-Class7/advanced-jenkins-s3-test
+branch: kirk-alton
+fork_source_commit: f41a7c9e08a933b3d2e46b252ea76a386cf3ef2c
+parent_repository: aaron-dm-mcdonald/new-jenkins-s3-test
+parent_main_at_review: aeb6eebaf0d664bc2ed4ab5990fcc6b6b979a47a
+sources:
+- repo_relative_path: Jenkinsfile
+  git_blob: f7887dd545ea57acfddf32b0d13ed281beee4a5b
+  description: The active pipeline checks out source, runs a Snyk IaC scan, initializes
+    Terraform and creates a plan. Its final input controls optional destruction.
+- repo_relative_path: 03-s3.tf
+  git_blob: 38cade624c7fdf73a5024ed64cf40543a04e49f4
+  description: This file declares the frontend S3 bucket.
+- repo_relative_path: plugins.yaml
+  git_blob: 4a667165e6ef458074abc1f45053c9329ae580da
+  description: Plugin declarations for the Jenkins installation.
+- repo_relative_path: naming-helpers.tf
+  git_blob: 3f74e95ff41bb523067ac209361a18cc526ade22
+  description: Terraform resources generate suffixes for resource names.
